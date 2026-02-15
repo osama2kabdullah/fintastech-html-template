@@ -11,177 +11,158 @@
 </head>
 
 <body>
-    <!-- Hero Section - Desktop -->
+    <!-- Hero Section -->
     <section class="hero">
-        <div class="curve-divider">
-            <svg viewBox="0 0 1200 81" preserveAspectRatio="none">
-                <path d="M1200 61.5175V81H600H0V61.5175C0 61.5175 269 0 600 0C931 0 1200 61.5175 1200 61.5175Z"></path>
-            </svg>
-        </div>
-        
         <div class="container">
-            <!-- Logo -->
-            <div style="margin-bottom: 2rem;">
-                <img src="assets/images/logo.svg" 
-                     alt="fintastech logo" 
-                     style="max-width: 228px;">
+            <div class="hero-logo">
+                <img src="assets/images/logo.svg" alt="FintasTech" style="max-width: 200px;" onerror="this.src='https://via.placeholder.com/200x50?text=FintasTech'">
             </div>
-            <br/>
-            <br/>
 
-            <!-- Hero Content -->
             <div class="hero-content">
                 <div class="hero-text">
-                    <h1>Spend Freely. Save Boldly.</h1>
-                    <p>Turn your spare change into serious savings with FintasTech — the financial tech app that's about to become your new money-saving BFF.</p>
-                    <a href="#signup" class="btn">SIGN UP FREE</a>
+                    <span class="badge">TRUSTED BY MODERN LANDLORDS</span>
+                    <h1>Secure & Voluntary Rental Verification</h1>
+                    <p>To ensure a safe, transparent, and trusted rental community, we offer a voluntary identity verification process for prospective renters.</p>
+                    
+                    <ul class="check-list">
+                        <li><i class="ph-bold ph-check-circle"></i> Completely optional process</li>
+                        <li><i class="ph-bold ph-check-circle"></i> No pressure, no obligation</li>
+                        <li><i class="ph-bold ph-lock-key"></i> Bank-grade encryption</li>
+                    </ul>
+
+                    <div style="display: flex; flex-direction: column; gap: 1rem; align-items: flex-start;">
+                        <a href="#signup" class="btn btn-primary">
+                            START SECURE VERIFICATION <i class="ph-bold ph-arrow-right"></i>
+                        </a>
+                        <a href="#features" class="btn btn-outline">
+                            WHY THIS HELPS YOU
+                        </a>
+                    </div>
                 </div>
+
                 <div class="hero-image">
-                    <img src="assets/images/desktop-hero-1.png" 
-                         alt="FintasTech App">
+                    <img src="assets/images/desktop-hero-1.png" alt="Verification Illustration" onerror="this.src='https://via.placeholder.com/500x500?text=Security+Illustration'">
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Features Section -->
-    <section class="features">
+    <!-- Why Section -->
+    <section class="features" id="features">
         <div class="container">
-            <!-- Features Header -->
-            <div class="features-header">
-                <h2>Not Just Another Budgeting App</h2>
-                <p>FintasTech takes the hassle out of saving by rounding up your everyday purchases to the nearest dollar, $5, or $10, and stashing away the extra dough in your savings account. It's like magic, but with money.</p>
+            <div class="section-header">
+                <h2>Why Verify Your Identity?</h2>
+                <p>Rental fraud and identity misuse are growing concerns. We protect renters and owners alike by maintaining a high-trust environment.</p>
             </div>
 
-            <!-- Features Image -->
-            <div class="desktop-hero-2 text-center" style="margin: 3rem 0;">
-                <img src="./assets/images/desktop-hero-2.svg" 
-                     alt="Features">
-            </div>
-
-            <!-- Feature Cards -->
-            <div class="feature-grid-2">
-                <div>
-                    <h2 style="color: #ffffff; margin-bottom: 2rem;">Your Wallet's New BFF</h2>
-                    <a href="#signup" class="btn" style="margin-bottom: 3rem;">SIGN UP FREE</a>
+            <div class="feature-grid-layout">
+                <div class="sticky-side">
+                    <h2 style="font-size: 2rem; margin-bottom: 2rem;">Verification helps us build a safer market for you.</h2>
+                    <a href="#signup" class="btn btn-primary">GET VERIFIED NOW</a>
                 </div>
 
-                <div class="feature-grid">
-                    <!-- Feature 1 -->
-                    <div class="feature-item">
-                        <img src="./assets/images/saving-icon.svg" 
-                            alt="effortless saving icon" 
-                            class="feature-icon">
-                        <div class="feature-content">
-                            <h3>Effortless Saving</h3>
-                            <p>Say goodbye to the days of mindless spending. With FintasTech, saving becomes as natural as scrolling through cat memes. We'll handle the hard work while you sit back and watch your savings grow.</p>
-                        </div>
+                <div class="feature-cards">
+                    <div class="feature-card">
+                        <i class="ph-duotone ph-shield-check"></i>
+                        <h3>Prevent Fraud</h3>
+                        <p>Stops impersonation and ensures your identity isn't being used by bad actors to apply for housing.</p>
                     </div>
-
-                    <!-- Feature 2 -->
-                    <div class="feature-item">
-                        <img src="./assets/images/roundups-icon.svg" 
-                            alt="custom roundups icon" 
-                            class="feature-icon">
-                        <div class="feature-content">
-                            <h3>Custom Roundups</h3>
-                            <p>Whether you're a penny pincher or a big spender, we've got you covered. Choose your roundup preference. Round up to the nearest 1, 5, or 10 dollars – and watch your savings grow at your own pace.</p>
-                        </div>
+                    <div class="feature-card">
+                        <i class="ph-duotone ph-list-checks"></i>
+                        <h3>Prioritize Reviews</h3>
+                        <p>Verified applications signals serious intent, allowing property managers to review you first.</p>
                     </div>
-
-                    <!-- Feature 3 -->
-                    <div class="feature-item">
-                        <img src="./assets/images/feature-icon.svg" 
-                            alt="track your stash icon" 
-                            class="feature-icon">
-                        <div class="feature-content">
-                            <h3>Track Your Stash</h3>
-                            <p>Curious how much moolah you've squirreled away? Our nifty dashboard lets you keep tabs on your savings in real time. It's like having a scoreboard for your financial awesomeness.</p>
-                        </div>
+                    <div class="feature-card">
+                        <i class="ph-duotone ph-clock-countdown"></i>
+                        <h3>Reduce Delays</h3>
+                        <p>Fewer follow-ups and background queries mean smoother lease approvals and faster move-ins.</p>
                     </div>
-
-                    <!-- Feature 4 -->
-                    <div class="feature-item">
-                        <img src="./assets/images/lock.svg" 
-                            alt="security icon" 
-                            class="feature-icon">
-                        <div class="feature-content">
-                            <h3>Bank-Grade Security</h3>
-                            <p>Your security is our top priority. Rest easy knowing that FintasTech employs state-of-the-art encryption and security measures to keep your money safe and sound.</p>
-                        </div>
+                    <div class="feature-card">
+                        <i class="ph-duotone ph-users-three"></i>
+                        <h3>Safe Community</h3>
+                        <p>When everyone is verified, the whole building becomes a safer place for residents and staff.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Testimonials Section -->
-    <section class="testimonials">
+    <!-- Optional Info Section -->
+    <section class="info-section">
         <div class="container">
-            <div class="testimonials-header">
-                <h2>Raving Reviews</h2>
+            <div class="section-header">
+                <h2 style="color: var(--accent-lime);">What You May Provide</h2>
+                <p>You remain in total control. The following items are requested but entirely optional for your verification.</p>
             </div>
 
-            <div class="testimonial-grid">
-                <!-- Testimonial 1 - Desktop -->
-                <div class="testimonial testimonial-1 hidden-mobile">
-                    <img src="./assets/images/testimonial-author-1.png" 
-                         alt="Emily S" 
-                         class="testimonial-image">
-                    <div class="text">
-                        <h3>Game-changer!</h3>
-                        <p>"FintasTech has been a game-changer for me. I've never been good with money, but this app has made budgeting and saving so simple!"</p>
-                        <p class="testimonial-author">EMILY S</p>
-                    </div>
+            <div class="info-grid">
+                <!-- ID Card -->
+                <div class="info-card">
+                    <h3><i class="ph ph-identification-card"></i> Government ID</h3>
+                    <p style="font-size: 0.95rem; opacity: 0.8;">Driver’s License, State ID, or Passport Photo Page. Both front and back are required for physical cards.</p>
                 </div>
 
-                <!-- Testimonial 2 - Mobile -->
-                <div class="testimonial testimonial-2">
-                    <img src="./assets/images/testimonial-author-2.png" 
-                         alt="Michael R" 
-                         class="testimonial-image">
-                    <div class="text">
-                        <h3>Genius!</h3>
-                        <p>"I love how FintasTech helps me save effortlessly. The round-up feature is genius! Now my high-yield savings account gets a little extra love with every purchase."</p>
-                        <p class="testimonial-author">MICHAEL R.</p>
-                    </div>
+                <!-- SSN Card -->
+                <div class="info-card">
+                    <h3><i class="ph ph-hash"></i> SSN (Optional)</h3>
+                    <p style="font-size: 0.95rem; opacity: 0.8;">Used strictly for ID matching. <strong>No credit check. No background report. No bureau interaction.</strong></p>
                 </div>
 
-                <!-- Testimonial 3 - Mobile -->
-                <div class="testimonial testimonial-3">
-                    <img src="./assets/images/testimonial-author-3.png" 
-                         alt="Courtney M" 
-                         class="testimonial-image">
-                    <div class="text">
-                        <h3>OMG!</h3>
-                        <p>"FintasTech really is my wallet's new BFF. The fact that it can transform my extra change from purchases into serious savings is AH-mazing."</p>
-                        <p class="testimonial-author">COURTNEY M.</p>
+                <!-- Privacy Featured Card -->
+                <div class="info-card featured">
+                    <div style="flex: 1;">
+                        <h3>Your Privacy Is Our Priority</h3>
+                        <p>We treat your data like our own. We use industry-standard security protocols to ensure your information stays between us.</p>
+                    </div>
+                    <div style="flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div style="font-size: 0.85rem;"><i class="ph ph-lock" style="color:var(--accent-lime)"></i> Encrypted Storage</div>
+                        <div style="font-size: 0.85rem;"><i class="ph ph-prohibit" style="color:var(--accent-lime)"></i> No Data Selling</div>
+                        <div style="font-size: 0.85rem;"><i class="ph ph-eye-slash" style="color:var(--accent-lime)"></i> Limited Access</div>
+                        <div style="font-size: 0.85rem;"><i class="ph ph-trash" style="color:var(--accent-lime)"></i> Deletion on Request</div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CTA Section -->
+    <!-- Final CTA -->
     <section class="cta">
-        <div class="shape-wrapper css-7vigyy">
-            <svg data-name="Shape Divider" data-testid="divider" xmlns="http://www.w3.org/2000/svg" 
-            viewBox="0 0 1200 81" preserveAspectRatio="none" class="curve-divider">
-            <path d="M1200 61.5175V81H600H0V61.5175C0 61.5175 269 0 600 0C931 0 1200 61.5175 1200 61.5175Z" 
-            class="curve" style="fill:rgb(10, 19, 59)"></path>
-            </svg>
-        </div>
         <div class="container">
-            <div style="max-width: 700px; margin: auto;">
-                <h1>Ready to Level-Up Your Money Game?</h1>
-                <p>Sign up now and start saving smarter, spending wiser, and living larger – because with FintasTech, your financial future looks brighter than ever!</p>
-                
-                <a href="#signup" class="btn">SIGN UP FREE</a>
-            </div>
+            <div class="cta-content">
+                <h1>Simple • Secure • No Pressure</h1>
+                <div style="margin: 2rem 0;">
+                    <span class="benefit-tag">✔ Faster Reviews</span>
+                    <span class="benefit-tag">✔ Higher Trust</span>
+                    <span class="benefit-tag">✔ Less Paperwork</span>
+                    <span class="benefit-tag">✔ Priority Status</span>
+                </div>
 
-            <div class="cta-image">
-                <img src="./assets/images/desktop-hero-3.png" 
-                     alt="FintasTech Features">
+                <div class="process-steps">
+                    <div class="step">
+                        <div class="step-num">1</div>
+                        <p><strong>Upload</strong></p>
+                    </div>
+                    <div class="step">
+                        <div class="step-num">2</div>
+                        <p><strong>Secure Review</strong></p>
+                    </div>
+                    <div class="step">
+                        <div class="step-num">3</div>
+                        <p><strong>Verify</strong></p>
+                    </div>
+                    <div class="step">
+                        <div class="step-num">4</div>
+                        <p><strong>Control</strong></p>
+                    </div>
+                </div>
+
+                <h2 style="color: var(--primary-dark); margin-bottom: 2rem;">Verify when you’re ready — 2 minutes is all it takes.</h2>
+                <a href="#signup" class="btn btn-primary">START SECURE VERIFICATION</a>
+                <p style="margin-top: 1.5rem; font-size: 0.9rem;">Your information. Your choice. Your control.</p>
+
+                <div class="cta-image" style="margin-top: 4rem;">
+                    <img src="./assets/images/desktop-hero-3.png" alt="Verification Final" style="max-width: 600px; margin: 0 auto;" onerror="this.src='https://via.placeholder.com/600x300?text=Secure+Portal'">
+                </div>
             </div>
         </div>
     </section>
@@ -189,11 +170,14 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>©2024 FintasTech | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> | Created with <a href="#">Leadpages</a></p>
-            
-            <img src="./assets/images/logo-2.svg" 
-                 alt="Leadpages" 
-                 class="footer-logo">
+            <img src="assets/images/logo.svg" alt="Logo" style="max-width: 120px; opacity: 0.5; margin-bottom: 2rem;" onerror="this.style.display='none'">
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Security Overview</a>
+                <a href="#">Support</a>
+            </div>
+            <p style="font-size: 0.8rem; opacity: 0.7;">© 2024 FintasTech. All rights reserved. Secure Rental Verification Division.</p>
         </div>
     </footer>
 </body>
