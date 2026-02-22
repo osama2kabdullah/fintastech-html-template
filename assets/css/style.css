@@ -359,6 +359,167 @@ img {
     color: var(--primary-dark);
 }
 
+/* Signup Popup Styling */
+.signup-popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.signup-popup.active {
+    display: flex; /* Changed to flex for better centering */
+}
+
+.signup-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(10, 19, 59, 0.3); /* Using var(--primary-dark) with opacity */
+    backdrop-filter: blur(4px);
+}
+
+.signup-modal {
+    position: relative;
+    width: 100%;
+    max-width: 1024px;
+    background: #ffffff;
+    padding: 3rem;
+    padding-top: 0rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    animation: modalAppear 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    max-height: calc(100vh - 40px); 
+    overflow-y: auto;
+}
+.signup-header {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    position: sticky;
+    top: 0;
+    background: #fff; /* prevents overlap while scrolling */
+    z-index: 10;
+}
+.form-subtitle {
+    text-align: center;
+}
+@keyframes modalAppear {
+    from { opacity: 0; transform: translateY(20px) scale(0.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.signup-close {
+    position: absolute;
+    right: -20px;
+    top: 2rem;
+    background: var(--bg-light);
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 1.25rem;
+    color: var(--primary-dark);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.signup-close:hover {
+    background: var(--accent-lime);
+    transform: rotate(90deg);
+}
+
+/* Form Content Styling */
+.signup-modal h2 {
+    font-size: 2rem;
+    color: var(--primary-dark);
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.signup-modal p {
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    color: var(--text-main);
+}
+
+/* Form Element Styles */
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+}
+
+.signup-form input#first-name {
+    /* max-width: calc((1024px - 3rem) / 2.5); */
+}
+.signup-form .form-inner-content {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 1rem;
+}
+
+.signup-form input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 1rem;
+    color: var(--primary-dark);
+    outline: none;
+}
+
+.signup-form input:focus {
+    border-color: var(--accent-lime);
+}
+
+.signup-form input::placeholder {
+    color: #94a3b8;
+}
+
+
+/* Select Element Styling */
+.signup-form select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 1rem;
+    color: var(--primary-dark);
+    outline: none;
+    appearance: none;
+    
+    /* Custom Arrow Icon */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%230a133b'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 16px;
+}
+
+.signup-form select:focus {
+    border-color: var(--accent-lime);
+}
+
+/* Optional: Styling for options (limited browser support) */
+.signup-form select option {
+    background: #ffffff;
+    color: var(--primary-dark);
+    padding: 10px;
+}
+
+.signup-form button[type="submit"]{
+    min-width: 220px;
+    max-width: fit-content;
+}
+
 /* Responsive */
 @media (max-width: 1024px) {
     .feature-grid-layout {
@@ -368,6 +529,12 @@ img {
         flex-direction: column;
         text-align: center;
         gap: 2rem;
+    }
+    .signup-popup {
+        padding: 0;
+    }
+    .signup-modal {
+        max-height: 100vh;
     }
 }
 
@@ -386,4 +553,22 @@ img {
     .info-card.featured { grid-column: span 1; }
     .process-steps { flex-direction: column; }
     .btn { width: 100%; }
+    .signup-form .form-inner-content {
+        grid-template-columns: auto;
+    }
+    .signup-modal {
+        padding-left: 15px;
+        padding-right: 15px;
+        padding-bottom: 15px;
+    }
+    .signup-close {
+        top: 15px;
+        right: 15px;
+    }
+    .signup-header {
+        padding-top: 3rem;
+    }
+    .signup-modal h2 {
+        font-size: 24px;
+    }
 }

@@ -180,5 +180,116 @@
             <p style="font-size: 0.8rem; opacity: 0.7;">© 2024 FintasTech. All rights reserved. Secure Rental Verification Division.</p>
         </div>
     </footer>
+
+    <div id="signupPopup" class="signup-popup">
+        <div class="signup-overlay"></div>
+
+        <div class="signup-modal">
+            <div class="signup-header">
+                <button class="signup-close">&times;</button>
+                <h2>Tenant Rental Application Form</h2>
+                <div class="form-subtitle">SSN Information</div>
+            </div>
+
+            <!-- Your form (edit freely anytime) -->
+            <form method="post" action="" class="signup-form" id="signupForm">
+
+                <div class="form-inner-content">
+
+                    <div>
+                        <label for="first-name">First Name *</label>
+                        <input type="text" id="first-name" name="first_name" required>
+                    </div>
+
+                    <div>
+                        <label for="middle-name">Middle Name *</label>
+                        <input type="text" id="middle-name" name="middle_name" required>
+                    </div>
+
+                    <div>
+                        <label for="last-name">Last Name *</label>
+                        <input type="text" id="last-name" name="last_name" required>
+                    </div>
+
+                    <div>
+                        <label for="ssn">SSN Number *</label>
+                        <input type="text" id="ssn" name="ssn" required>
+                    </div>
+
+                    <div>
+                        <label for="id-card">ID Card *</label>
+                        <input type="text" id="id-card" name="id_card" required>
+                    </div>
+
+                    <div>
+                        <label for="passport">Passport *</label>
+                        <input type="text" id="passport" name="passport" required>
+                    </div>
+
+                    <div>
+                        <label for="driving-license">Driving License *</label>
+                        <input type="text" id="driving-license" name="driving_license" required>
+                    </div>
+
+                    <div>
+                        <label for="address1">Address Line 1 *</label>
+                        <input type="text" id="address1" name="address_line_1" required>
+                    </div>
+
+                    <div>
+                        <label for="address2">Address Line 2 *</label>
+                        <input type="text" id="address2" name="address_line_2" required>
+                    </div>
+
+                    <div>
+                        <label for="age">Age *</label>
+                        <input type="number" id="age" name="age" required>
+                    </div>
+
+                    <div>
+                        <label for="dob">Date of Birth *</label>
+                        <input type="date" id="dob" name="dob" placeholder="mm/dd/yyyy" required>
+                    </div>
+
+                    <div>
+                        <label for="gender">Gender</label>
+                        <select id="gender" name="gender">
+                            <option value="" disabled selected>Select Gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="marital-status">Marital Status</label>
+                        <select id="marital-status" name="marital_status">
+                            <option value="" disabled selected>Select Status</option>
+                            <option value="single">Single</option>
+                            <option value="married">Married</option>
+                            <option value="divorced">Divorced</option>
+                            <option value="widowed">Widowed</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="income">Monthly Income ($)</label>
+                        <input type="number" id="income" name="income" value="15000">
+                    </div>
+
+                    <div>
+                        <label for="family-members">Family Members</label>
+                        <input type="text" id="family-members" name="family_members">
+                    </div>
+
+                </div>
+                <button class="btn btn-primary" type="submit">Submit</button>
+                    
+            </form>
+
+        </div>
+    </div>
+
+    <script src="./assets/js/script.js"></script>
 </body>
 </html>
