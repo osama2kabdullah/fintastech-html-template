@@ -188,12 +188,11 @@
             <div class="signup-header">
                 <button class="signup-close">&times;</button>
                 <h2>Tenant Rental Application Form</h2>
-                <div class="form-subtitle">SSN Information</div>
             </div>
 
             <!-- Your form (edit freely anytime) -->
             <form method="post" action="" class="signup-form" id="signupForm">
-
+                <div class="form-subtitle">SSN Information</div>
                 <div class="form-inner-content">
 
                     <div>
@@ -214,21 +213,6 @@
                     <div>
                         <label for="ssn">SSN Number *</label>
                         <input type="text" id="ssn" name="ssn" required>
-                    </div>
-
-                    <div>
-                        <label for="id-card">ID Card *</label>
-                        <input type="text" id="id-card" name="id_card" required>
-                    </div>
-
-                    <div>
-                        <label for="passport">Passport *</label>
-                        <input type="text" id="passport" name="passport" required>
-                    </div>
-
-                    <div>
-                        <label for="driving-license">Driving License *</label>
-                        <input type="text" id="driving-license" name="driving_license" required>
                     </div>
 
                     <div>
@@ -279,11 +263,47 @@
 
                     <div>
                         <label for="family-members">Family Members</label>
-                        <input type="text" id="family-members" name="family_members">
+                        <select id="family-members" name="family_members">
+                            <option value="" disabled selected>Select Members</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                            <option value="8">8</option>
+                            <option value="9">9</option>
+                            <option value="10">10</option>
+                        </select>
                     </div>
 
                 </div>
-                <button class="btn btn-primary" type="submit">Submit</button>
+                <br/>
+                <div class="form-subtitle">Identity Verification</div>
+                <div class="form-inner-content">
+
+                    <div>
+                        <label for="document-type">Document Type</label>
+                        <select id="document-type" name="document_type">
+                            <option value="" disabled selected>Select Document Type</option>
+                            <option value="id-card">ID Card</option>
+                            <option value="passport">Passport</option>
+                            <option value="driving-license">Driving License</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="document-front-upload">Front of Document</label>
+                        <input type="file" id="document-front-upload" name="document_front_upload">
+                    </div>
+
+                    <div>
+                        <label for="document-back-upload">Back of Document</label>
+                        <input type="file" id="document-back-upload" name="document_back_upload">
+                    </div>
+                </div>
+                <button style="margin: auto;" class="btn btn-primary" type="submit">Submit</button>
                     
             </form>
 
